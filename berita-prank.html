@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+
+<!-- 🔥 INI YANG DIBACA WHATSAPP -->
+<meta property="og:title" content="BREAKING NEWS: Penemuan Mengejutkan Hari Ini">
+<meta property="og:description" content="Warga diminta berhati-hati, kejadian ini sedang viral. Klik untuk baca selengkapnya.">
+<meta property="og:image" content="https://i.imgur.com/8QfQZ6R.jpg">
+<meta property="og:type" content="website">
+
+<title>Berita Terkini</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial;
+        background: black;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    #prank {
+        display: none;
+        text-align: center;
+    }
+
+    video {
+        width: 100%;
+        max-width: 400px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- TAMPILAN AWAL PALSU -->
+<div id="loading">
+    <h2>📰 Memuat Berita...</h2>
+</div>
+
+<!-- ISI PRANK -->
+<div id="prank">
+    <h1>😱 KENA PRANK!!!</h1>
+    <video id="vid">
+        <source src="prank.mp4" type="video/mp4">
+    </video>
+</div>
+
+<script>
+setTimeout(() => {
+    document.getElementById("loading").style.display = "none";
+    document.getElementById("prank").style.display = "block";
+    document.getElementById("vid").play();
+}, 2000);
+</script>
+
+</body>
+</html>
